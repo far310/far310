@@ -1,19 +1,15 @@
-# 你好，我是 farall
+![farall 的 GitHub 主页横幅](./farall-banner.png)
 
-我做 Web 应用和浏览器工具。最近在开发「墨格 MOGE」，一个支持所见即所得编辑的开源 Markdown 简历编辑器。
+我是 **farall**，做 Web 应用和浏览器工具。
 
-[体验墨格](https://moge.work/) · [查看源码](https://github.com/far310/moge) · [浏览全部仓库](https://github.com/far310?tab=repositories)
+## 墨格 MOGE
 
-## 当前项目 · 墨格 MOGE
+开源 Markdown 简历编辑器。用社区模板起稿，在 A4 纸面上边改边看，完成后导出 PDF。支持 AI 辅助写作和 Yjs 实时协作。
 
-从 Markdown 或社区模板开始写简历，在 A4 纸面上边改边看，完成后直接导出 PDF。墨格也支持 AI 辅助写作和 Yjs 多人协作。
+**[在线体验 ↗](https://moge.work/)** · [查看源码](https://github.com/far310/moge)
 
-**技术栈**　TypeScript、React、Next.js、Tiptap、Yjs
+## 技术栈
 
-## 其他公开项目
+![TypeScript、React、Next.js、Tailwind CSS、Vue 和 Python](https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,vue,py&theme=dark)
 
-| 项目 | 内容 |
-| --- | --- |
-| [bookmarkManagerPlugin](https://github.com/far310/bookmarkManagerPlugin) | 用 TypeScript 编写的 Chrome 书签管理扩展 |
-| [learnWeb3](https://github.com/far310/learnWeb3) | Vue 3 与 viem 的 Web3 学习项目 |
-| [emailNotify](https://github.com/far310/emailNotify) | Python 邮件提醒工具 |
+[书签管理扩展](https://github.com/far310/bookmarkManagerPlugin) · [Web3 学习项目](https://github.com/far310/learnWeb3) · [邮件提醒工具](https://github.com/far310/emailNotify)
